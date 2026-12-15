@@ -24,7 +24,7 @@ If you want to see how the pieces fit together, start with [**Fitch Kit**](https
 
 ## Extra models and second opinions
 
-- [**Cursor SDK**](https://github.com/fitchmultz/pi-cursor-sdk) — run Cursor agents inside Pi, locally or in Cursor Cloud, while keeping access to your Pi sessions and tools.
+- [**Cursor SDK**](https://github.com/fitchmultz/pi-cursor-sdk) — run Cursor agents from Pi, locally with access to your Pi tools or remotely in Cursor Cloud.
 - [**Oracle**](https://github.com/fitchmultz/pi-oracle) — bundle project files and send questions to ChatGPT or Grok in the background so you can keep working while they think.
 - [**Z.AI MCP**](https://github.com/fitchmultz/pi-zai-mcp) — search the web, read web pages and public GitHub repositories, and analyze images or video in Pi using Z.AI.
 
